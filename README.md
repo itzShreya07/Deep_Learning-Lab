@@ -135,7 +135,7 @@ or upload the notebook to **Google Colab**.
 
 ## Author
 
-**Rahul**
+**R D SHREYA LAKSHMI**
 
 B.Tech Artificial Intelligence & Data Science
 
